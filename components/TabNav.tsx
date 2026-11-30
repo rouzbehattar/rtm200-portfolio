@@ -1,9 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Grid3X3, Award, Zap, Star, Briefcase, BookOpen } from "lucide-react";
+import { Grid3X3, Award, Zap, Star, Briefcase, BookOpen, GraduationCap } from "lucide-react";
 
-type Tab = "projects" | "skills" | "certificates" | "pinned" | "experience" | "articles";
+type Tab = "projects" | "skills" | "certificates" | "pinned" | "experience" | "articles" | "research";
 
 const TABS: { id: Tab; label: string; icon: React.ReactNode }[] = [
   { id: "pinned", label: "Pinned", icon: <Star size={15} /> },
@@ -12,6 +12,7 @@ const TABS: { id: Tab; label: string; icon: React.ReactNode }[] = [
   { id: "articles", label: "Articles", icon: <BookOpen size={15} /> },
   { id: "skills", label: "Skills", icon: <Zap size={15} /> },
   { id: "certificates", label: "Certificates", icon: <Award size={15} /> },
+  { id: "research", label: "Research", icon: <GraduationCap size={15} /> },
 ];
 
 export function TabNav({
@@ -41,7 +42,7 @@ export function TabNav({
               }}
             >
               {tab.icon}
-              <span className="hidden sm:inline">{tab.label}</span>
+              <span className="hidden sm:inline text-start tracking-normal">{tab.label}</span>
               {active === tab.id && (
                 <motion.div
                   layoutId="tab-indicator"

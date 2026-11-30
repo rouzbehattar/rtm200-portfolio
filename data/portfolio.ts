@@ -435,6 +435,42 @@ export const articles: Article[] = [
 ];
 
 
+export interface Research {
+  id: string;
+  title: string;
+  description: string;
+  date: string;
+  readTime: string;
+  tags: string[];
+  url: string;
+  color: string;
+  language: string;
+}
+
+export const research: Research[] = [
+  {
+    id: "1",
+    title: "API Design Basics: REST, GraphQL, gRPC, and the Hard Parts",
+    description: "Resource modeling, GraphQL's N+1 problem, gRPC streaming, versioning strategies, idempotency keys, and cursor pagination done right.",
+    date: "Nov 2026",
+    readTime: "25 min read",
+    tags: ["System Desing", "Api", "Rest", "gRPC", "Graphql"],
+    url: "https://hld.handbook.academy/curriculum/prerequisites/api-design-basics/",
+    color: "#3b82f6",
+    language: "eng",
+  },
+  {
+    id: "2",
+    title: "SQL injection",
+    description: "introduces SQL injection, detect and exploit SQLi to uncover hidden data and manipulate application behavior, as well as essential techniques to secure applications against SQLi attacks.",
+    date: "Nov 2026",
+    readTime: "180 min read",
+    tags: ["Security", "Database", "sql", "portswigger", "lab"],
+    url: "https://portswigger.net/web-security/learning-paths/sql-injection",
+    color: "#C73232",
+    language: "eng",
+  },
+];
 
 
 
@@ -443,4 +479,5 @@ export const stats = {
   skills: skills.length,
   certificates: certificates.length,
   articles: articles.length,
+  research: research.length
 };
