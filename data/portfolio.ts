@@ -421,6 +421,17 @@ export const articles: Article[] = [
     color: "#E63BF6",
     language: "eng",
   },
+  {
+    id: "3",
+    title: "Preventing Overselling: Simple Database Concurrency in Laravel",
+    description: "simple way to handle database concurrency",
+    date: "Nov 2026",
+    readTime: "2 min read",
+    tags: ["System Security", "Database", "Laravel", "Backend"],
+    mediumUrl: "https://medium.com/@rouzbehattar/preventing-overselling-simple-database-concurrency-in-laravel-32fc4983dfbb?postPublishedType=initial",
+    color: "#44F63B",
+    language: "eng",
+  },
 ];
 
 
