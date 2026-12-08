@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { Grid3X3, Award, Zap, Star, Briefcase, BookOpen, GraduationCap } from "lucide-react";
 
-type Tab = "projects" | "skills" | "certificates" | "pinned" | "experience" | "articles" | "research";
+type Tab = "projects" | "skills" | "certificates" | "pinned" | "experience" | "articles" | "learning";
 
 const TABS: { id: Tab; label: string; icon: React.ReactNode }[] = [
   { id: "pinned", label: "Pinned", icon: <Star size={15} /> },
@@ -12,7 +12,7 @@ const TABS: { id: Tab; label: string; icon: React.ReactNode }[] = [
   { id: "articles", label: "Articles", icon: <BookOpen size={15} /> },
   { id: "skills", label: "Skills", icon: <Zap size={15} /> },
   { id: "certificates", label: "Certificates", icon: <Award size={15} /> },
-  { id: "research", label: "Research", icon: <GraduationCap size={15} /> },
+  { id: "learning", label: "Learning", icon: <GraduationCap size={15} /> },
 ];
 
 export function TabNav({

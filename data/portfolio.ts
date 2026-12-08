@@ -435,7 +435,7 @@ export const articles: Article[] = [
 ];
 
 
-export interface Research {
+export interface Learning {
   id: string;
   title: string;
   description: string;
@@ -445,9 +445,10 @@ export interface Research {
   url: string;
   color: string;
   language: string;
+  category: string;
 }
 
-export const research: Research[] = [
+export const learning: Learning[] = [
   {
     id: "1",
     title: "API Design Basics: REST, GraphQL, gRPC, and the Hard Parts",
@@ -458,6 +459,7 @@ export const research: Research[] = [
     url: "https://hld.handbook.academy/curriculum/prerequisites/api-design-basics/",
     color: "#3b82f6",
     language: "eng",
+    category: "backend"
   },
   {
     id: "2",
@@ -469,6 +471,7 @@ export const research: Research[] = [
     url: "https://portswigger.net/web-security/learning-paths/sql-injection",
     color: "#C73232",
     language: "eng",
+    category: "security"
   },
 ];
 
@@ -479,5 +482,5 @@ export const stats = {
   skills: skills.length,
   certificates: certificates.length,
   articles: articles.length,
-  research: research.length
+  learning: learning.length
 };

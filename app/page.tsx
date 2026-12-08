@@ -10,11 +10,11 @@ import { SkillsSection } from "@/components/SkillsSection";
 import { CertificatesSection } from "@/components/CertificatesSection";
 import { ExperienceSection } from "@/components/ExperienceSection";
 import { ArticlesSection } from "@/components/ArticlesSection";
-import { ResearchSection } from "@/components/ResearchSection";
-import { projects, profile, articles, experiences, certificates, research } from "@/data/portfolio";
+import { LearningSection } from "@/components/LearningSection";
+import { projects, profile, articles, experiences, certificates, learning } from "@/data/portfolio";
 import { Asterisk, BookOpen } from "lucide-react";
 
-type Tab = "projects" | "skills" | "certificates" | "pinned" | "experience" | "articles" | "research";
+type Tab = "projects" | "skills" | "certificates" | "pinned" | "experience" | "articles" | "learning";
 
 const fadeUp = {
   initial: { opacity: 0, y: 20 },
@@ -117,14 +117,10 @@ export default function Home() {
             </motion.div>
           )}
 
-          {tab === "research" && (
-            <motion.div key="research" {...fadeUp}>
-              <SectionLabel>
-                <Asterisk size={15} />
-                Research ({research.length})
-              </SectionLabel>
+          {tab === "learning" && (
+            <motion.div key="learning" {...fadeUp}>
               <div className="mt-4">
-                <ResearchSection />
+                <LearningSection />
               </div>
             </motion.div>
           )}
