@@ -430,7 +430,18 @@ export const articles: Article[] = [
     readTime: "2 min read",
     tags: ["System Security", "Database", "Laravel", "Backend"],
     mediumUrl: "https://medium.com/@rouzbehattar/preventing-overselling-simple-database-concurrency-in-laravel-32fc4983dfbb?postPublishedType=initial",
-    color: "#44F63B",
+    color: "#48D941",
+    language: "eng",
+  },
+  {
+    id: "4",
+    title: "Building a Next.js Application With an External REST API",
+    description: "We know that Next.js can handle both frontend and backend, but you might prefer using a separate backend for your application and Next.js for your frontend.",
+    date: "Dec 2026",
+    readTime: "5 min read",
+    tags: ["Frontend", "NextJs", "Structure"],
+    mediumUrl: "https://medium.com/@rouzbehattar/building-a-next-js-application-with-an-external-rest-api-63ed4e9c29fb",
+    color: "#3b82f6",
     language: "eng",
   },
 ];
@@ -449,6 +460,19 @@ export interface Learning {
   category: string;
 }
 
+// categories:
+// fundamentals	DNS, HTTP, TCP/IP, OSI
+// networking	Routing, proxies, load balancing
+// backend	APIs, authentication, server-side development
+// databases	PostgreSQL, Redis, indexing, transactions
+// architecture	Design patterns, microservices, distributed systems
+// infrastructure	Linux, Docker, CI/CD, deployment
+// security	Encryption, TLS, OWASP, authorization
+// programming	Algorithms, data structures, language concepts
+
+
+// difficulty:
+// begginer:#22C55E, Intermediate:#3B82F6, Advanced:#F59E0B, Expert: #EF4444
 export const learning: Learning[] = [
   {
     id: "1",
@@ -458,9 +482,9 @@ export const learning: Learning[] = [
     readTime: "25 min read",
     tags: ["System Desing", "Api", "Rest", "gRPC", "Graphql"],
     url: "https://hld.handbook.academy/curriculum/prerequisites/api-design-basics/",
-    color: "#3b82f6",
+    color: "#22C55E",
     language: "eng",
-    category: "backend"
+    category: "Backend"
   },
   {
     id: "2",
@@ -468,11 +492,35 @@ export const learning: Learning[] = [
     description: "introduces SQL injection, detect and exploit SQLi to uncover hidden data and manipulate application behavior, as well as essential techniques to secure applications against SQLi attacks.",
     date: "Nov 2026",
     readTime: "180 min read",
-    tags: ["Security", "Database", "sql", "portswigger", "lab"],
+    tags: ["Web Security", "Database", "SQL", "Pentesting", "Portswigger", "Labs"],
     url: "https://portswigger.net/web-security/learning-paths/sql-injection",
-    color: "#C73232",
+    color: "#3B82F6",
     language: "eng",
-    category: "security"
+    category: "Security"
+  },
+  {
+    id: "3",
+    title: "DNS",
+    description: "Understanding basics of DNS, record types, caching, and how domain names map to IP addresses.",
+    date: "Dec 2026",
+    readTime: "5 min read",
+    tags: ["Networking", "Backend", "Foundations"],
+    url: "https://be-handbook.vercel.app/docs/foundations/dns",
+    color: "#22C55E",
+    language: "eng",
+    category: "Fundamentals"
+  },
+  {
+    id: "4",
+    title: "Cross-origin resource sharing (CORS)",
+    description: "This learning path provides an in-depth understanding of CORS, including common examples of CORS-based attacks and how to protect against these attacks.",
+    date: "Dec 2026",
+    readTime: "35 min read",
+    tags: ["Web Security", "Browser Security", "HTTP", "Cross-Origin", "Pentesting", "PortSwigger", "Labs"],
+    url: "https://portswigger.net/web-security/learning-paths/cors/cors-what-is-cors-cross-origin-resource-sharing/cors/what-is-cors-cross-origin-resource-sharing",
+    color: "#3B82F6",
+    language: "eng",
+    category: "Security"
   },
 ];
 
