@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { MapPin, Linkedin, Github, DockIcon, FileText } from "lucide-react";
+import { MapPin, Linkedin, Github, DockIcon, FileText, Book } from "lucide-react";
 import { profile, stats } from "@/data/portfolio";
 
 export function ProfileHeader() {
@@ -45,7 +45,7 @@ export function ProfileHeader() {
           </motion.div>
 
           <div className="flex-1 flex flex-col gap-4">
-            <div className="flex flex-col sm:flex-row sm:items-center gap-3">
+            <div className="flex flex-col sm:flex-row sm:items-start gap-3">
               <div>
                 <h1
                   className="text-xl md:text-2xl font-semibold tracking-tight"
@@ -58,10 +58,11 @@ export function ProfileHeader() {
                 </p>
               </div>
 
-              <div className="flex items-center gap-2 sm:ml-auto">
+              <div className="grid grid-cols-2 items-center gap-2 sm:ml-auto">
                 <SocialButton href={profile.links.cv} icon={<FileText size={14} />} label="CV" />
                 <SocialButton href={profile.links.linkedin} icon={<Linkedin size={14} />} label="LinkedIn" />
                 <SocialButton href={profile.links.github} icon={<Github size={14} />} label="GitHub" />
+                <SocialButton href={profile.links.medium} icon={<Book size={14} />} label="Medium" />
               </div>
             </div>
 
