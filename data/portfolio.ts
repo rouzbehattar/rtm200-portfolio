@@ -542,7 +542,7 @@ export const learning: Learning[] = [
     readTime: "20 min read",
     tags: ["Web Security", "Browser Security", "HTTP", "Path-Traversal", "Pentesting", "PortSwigger", "Labs"],
     url: "https://portswigger.net/web-security/learning-paths/path-traversal/what-is-path-traversal/file-path-traversal/what-is-path-traversal",
-    color: "#3B82F6",
+    color: "#22C55E",
     language: "eng",
     category: "Security"
   },
