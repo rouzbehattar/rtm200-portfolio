@@ -522,6 +522,30 @@ export const learning: Learning[] = [
     language: "eng",
     category: "Security"
   },
+  {
+    id: "5",
+    title: "Introduction to the design and analysis of algorithms",
+    description: "A book i studied during my university semester, covering algorithm design, analysis, and the fundamentals of computational complexity.",
+    date: "Dec 2026",
+    readTime: "1680 min read",
+    tags: ["Computer Science", "Algorithms", "Optimization"],
+    url: "https://github.com/hoangAnh19/Books/blob/master/[1]%20A.%20Levitin.%20Introduction%20to%20the%20Design%20and%20Analysis%20of%20Algorithms,%20Addison%20Wesley,%203rd%20edition,%202011.pdf",
+    color: "#3B82F6",
+    language: "eng",
+    category: "Fundamentals"
+  },
+  {
+    id: "6",
+    title: "Path traversal",
+    description: "",
+    date: "Dec 2026",
+    readTime: "20 min read",
+    tags: ["Web Security", "Browser Security", "HTTP", "Path-Traversal", "Pentesting", "PortSwigger", "Labs"],
+    url: "https://portswigger.net/web-security/learning-paths/path-traversal/what-is-path-traversal/file-path-traversal/what-is-path-traversal",
+    color: "#3B82F6",
+    language: "eng",
+    category: "Security"
+  },
 ];
 
 
