@@ -530,7 +530,7 @@ export const learning: Learning[] = [
     readTime: "1680 min read",
     tags: ["Computer Science", "Algorithms", "Optimization"],
     url: "https://github.com/hoangAnh19/Books/blob/master/[1]%20A.%20Levitin.%20Introduction%20to%20the%20Design%20and%20Analysis%20of%20Algorithms,%20Addison%20Wesley,%203rd%20edition,%202011.pdf",
-    color: "#3B82F6",
+    color: "#F59E0B",
     language: "eng",
     category: "Fundamentals"
   },
@@ -540,9 +540,33 @@ export const learning: Learning[] = [
     description: "Learned how path traversal vulnerabilities work, how they can expose files on a server, and how to identify them through PortSwigger labs.",
     date: "Dec 2026",
     readTime: "20 min read",
-    tags: ["Web Security", "Browser Security", "HTTP", "Path-Traversal", "Pentesting", "PortSwigger", "Labs"],
+    tags: ["Web Security", "Browser Security", "Path-Traversal", "Pentesting", "PortSwigger", "Labs"],
     url: "https://portswigger.net/web-security/learning-paths/path-traversal/what-is-path-traversal/file-path-traversal/what-is-path-traversal",
     color: "#22C55E",
+    language: "eng",
+    category: "Security"
+  },
+  {
+    id: "7",
+    title: "JWT vulnerabilities",
+    description: "Solved all the labs for JWT in Portswigger and learned basic security of JWT.",
+    date: "Dec 2026",
+    readTime: "xx min read",
+    tags: ["Web Security", "JWT", "Pentesting", "PortSwigger", "Labs"],
+    url: "https://portswigger.net/web-security/jwt",
+    color: "#3B82F6",
+    language: "eng",
+    category: "Security"
+  },
+  {
+    id: "7",
+    title: "XSS vulnerabilities",
+    description: "Learned about XSS and Solved many Lab related to XSS attacks.",
+    date: "Dec 2026",
+    readTime: "xx min read",
+    tags: ["Web Security", "XSS", "Pentesting", "PortSwigger", "Labs"],
+    url: "https://portswigger.net/web-security/cross-site-scripting",
+    color: "#3B82F6",
     language: "eng",
     category: "Security"
   },
