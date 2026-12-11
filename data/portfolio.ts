@@ -537,7 +537,7 @@ export const learning: Learning[] = [
   {
     id: "6",
     title: "Path traversal",
-    description: "",
+    description: "Learned how path traversal vulnerabilities work, how they can expose files on a server, and how to identify them through PortSwigger labs.",
     date: "Dec 2026",
     readTime: "20 min read",
     tags: ["Web Security", "Browser Security", "HTTP", "Path-Traversal", "Pentesting", "PortSwigger", "Labs"],
