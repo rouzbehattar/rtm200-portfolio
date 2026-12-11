@@ -551,7 +551,7 @@ export const learning: Learning[] = [
     title: "JWT vulnerabilities",
     description: "Solved all the labs for JWT in Portswigger and learned basic security of JWT.",
     date: "Dec 2026",
-    readTime: "xx min read",
+    readTime: "180 min read",
     tags: ["Web Security", "JWT", "Pentesting", "PortSwigger", "Labs"],
     url: "https://portswigger.net/web-security/jwt",
     color: "#3B82F6",
