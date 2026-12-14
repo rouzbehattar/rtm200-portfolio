@@ -570,6 +570,19 @@ export const learning: Learning[] = [
     language: "eng",
     category: "Security"
   },
+  {
+    id: "8",
+    title: "HTTP",
+    description: "Learned the fundamentals of HTTP, including requests, responses, headers, methods, status codes, and cookies.",
+    date: "Dec 2026",
+    readTime: "120 min read",
+    tags: ["HTTP", "Web Security", "Networking", "MDN"],
+    url: "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+    color: "#3B82F6",
+    language: "eng",
+    category: "Fundamentals"
+  },
+
 ];
 
 
