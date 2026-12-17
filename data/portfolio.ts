@@ -570,6 +570,30 @@ export const learning: Learning[] = [
     language: "eng",
     category: "Security"
   },
+  {
+    id: "8",
+    title: "Race Condition",
+    description: "Learned the basics of race conditions, unexpected behavior on concurrent requests and how to identify these vulnerabilities by PortSwigger labs.",
+    date: "Dec 2026",
+    readTime: "120 min read",
+    tags: ["Web Security", "Race condition", "Pentesting", "PortSwigger", "Labs"],
+    url: "https://portswigger.net/web-security/learning-paths/race-conditions/race-conditions-limit-overrun/race-conditions/limit-overrun-race-conditions",
+    color: "#3B82F6",
+    language: "eng",
+    category: "Security"
+  },
+  {
+    id: "9",
+    title: "Asynchronous JavaScript",
+    description: "Understanding asynchronous JavaScript, promises, async/await and how JavaScript handles it",
+    date: "Dec 2026",
+    readTime: "30 min read",
+    tags: ["JavaScript", "Async Programming", "Async/Await","Concurrency"],
+    url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS",
+    color: "#3B82F6",
+    language: "eng",
+    category: "Programming"
+  },
 ];
 
 
