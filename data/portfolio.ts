@@ -38,10 +38,7 @@ export const skills = [
 
   { name: "Web Security", category: "Security" },
   { name: "Penetration Testing", category: "Security" },
-  { name: "OWASP Top 10", category: "Security" },
-  { name: "XSS", category: "Security" },
-  { name: "SQL Injection", category: "Security" },
-  { name: "CSRF", category: "Security" },
+  { name: "API Security", category: "Security" },
 ];
 
 export interface Project {
