@@ -591,6 +591,18 @@ export const learning: Learning[] = [
     language: "eng",
     category: "Programming"
   },
+  {
+    id: "10",
+    title: "API testing",
+    description: "Testing API endpoints understanding their vulnerabilities and preventing them using portswigger",
+    date: "Dec 2026",
+    readTime: "120 min read",
+    tags: ["Web Security", "API Security", "Pentesting", "PortSwigger", "Labs"],
+    url: "https://portswigger.net/web-security/learning-paths/api-testing/api-testing-api-recon/api-testing/api-recon",
+    color: "#3B82F6",
+    language: "eng",
+    category: "Security"
+  },
 ];
 
 
