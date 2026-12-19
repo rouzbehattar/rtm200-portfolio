@@ -603,6 +603,18 @@ export const learning: Learning[] = [
     language: "eng",
     category: "Security"
   },
+  {
+    id: "11",
+    title: "Design a Chat System (WhatsApp / Messenger / Signal)",
+    description: "Staff-level design for 1:1 and small-group chat at WhatsApp scale: 500M concurrent connections, message ordering, E2E encryption, and storage model trade-offs.",
+    date: "Dec 2026",
+    readTime: "100 min read",
+    tags: ["System Design", "High-Level Design", "Distributed Systems", "Microservices", "WebSockets", "Scalability", "Database Architecture", "E2EE"],
+    url: "https://hld.handbook.academy/curriculum/case-studies/chat-system/",
+    color: "#EF4444",
+    language: "eng",
+    category: "Architecture"
+  },
 ];
 
 
